@@ -1,0 +1,1758 @@
+{
+  "fiscalYearLabel": "令和8年",
+  "yearOverview": "令和8年は定例会4回・臨時会4回の計8会期があり、第4回定例会（12月2日〜18日）は開催中です。令和9年第1回定例会は開催予定としてのみ触れています。\n第1回定例会では一般会計617億1,100万円（+4.0％、5年連続で過去最大）の当初予算を賛成16・反対3で可決し、みんなの自治会推進条例などを新設しました。第3回定例会では令和7年度一般会計決算が本市初の不認定となり、農業振興対策事業補助金の不適切な事務処理が大きな争点になりました。議員定数を22人から20人へ削減する条例も可決されています。\n上程は議案・陳情・報告など計130件で、否決は確認できていません。一般質問は定例会4回で延べ66人（12月は通告分）。代表質問の区分は公式資料で確認できないため、全て一般質問として扱っています。議員ごとの賛否は公式公表があるため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。",
+  "sessions": [
+    {
+      "id": "2026-01-extra1",
+      "name": "令和8年第1回臨時会",
+      "type": "臨時会",
+      "status": "held",
+      "overview": "令和7年度補正予算2件のみ。いずれも全員賛成（鈴木さよ子議員欠席、議長は表決に加わらず）で原案可決され、賛否の分かれはなかった。",
+      "bills": [
+        {
+          "id": "2026-01-extra1-1",
+          "number": "議案第1号",
+          "title": "令和7年度海老名市一般会計補正予算（第9号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg141_81.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-01-extra1-2",
+          "number": "議案第2号",
+          "title": "令和7年度海老名市公共下水道事業会計補正予算（第3号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg141_81.pdf",
+          "vote": "賛成19・反対0"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg141_81.pdf",
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB809_12.pdf",
+        "https://ebina.gijiroku.com/g07_gian_sanpi.asp"
+      ],
+      "startDate": "2026-01-16",
+      "endDate": "2026-01-16"
+    },
+    {
+      "id": "2026-03-regular1",
+      "name": "令和8年第1回定例会",
+      "type": "定例会",
+      "status": "held",
+      "overview": "令和8年度当初予算（一般会計617億1,100万円・+4.0％）が中心。みんなの自治会推進条例、障がい者地域活動センター・児童発達支援センター設置条例を新設。予算・国保税・給食費条例等は反対3人前後で分かれたが否決案件なし。議員定数削減を求めない陳情は結論に至らず、9月の定数削減議論につながった。",
+      "bills": [
+        {
+          "id": "2026-03-regular1-1",
+          "number": "報告第1号",
+          "title": "専決処分の承認を求めることについて（令和7年度海老名市一般会計補正予算（第10号））",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-2",
+          "number": "議案第3号",
+          "title": "海老名市みんなの自治会推進条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成17・反対2",
+          "summary": "自治会加入率低下・担い手不足を受け、市民・自治会・事業者・市の役割と基本理念を定め自発的参加を促す条例。加入は自由であることを前提とする。",
+          "discussion": "議会だより第219号では、加入率が60％を割る状況や価値観の多様化を背景に支援の必要性が問われ、市は自治会本来の自発性を尊重しつつ支援すると答弁。反対2人で賛成多数可決。"
+        },
+        {
+          "id": "2026-03-regular1-3",
+          "number": "議案第4号",
+          "title": "海老名市立障がい者地域活動センター設置条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成15・反対4",
+          "summary": "社家二丁目に建設中の（仮称）障がい者ケアセンター内に置く地域活動センター「よつば」の設置目的・開館時間・休館日等を定める。",
+          "discussion": "生活介護・地域活動支援・基幹相談支援等を担う施設で、当面直営、将来的な指定管理者制度導入の考え方や閉館時刻（午後6時、貸館は午後9時まで）が委員会で問われた。"
+        },
+        {
+          "id": "2026-03-regular1-4",
+          "number": "議案第5号",
+          "title": "海老名市立児童発達支援センター設置条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成16・反対3",
+          "summary": "わかば会館を改修し児童発達支援センター「わかば」として、発達に特性のある児童や医療的ケア児と家族への専門的支援・相談の拠点とする条例。令和10年4月施行予定と議会だよりに記載。",
+          "discussion": "人材不足の中で専門職確保や事業所への助言体制が問われた。"
+        },
+        {
+          "id": "2026-03-regular1-5",
+          "number": "議案第6号",
+          "title": "海老名市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成16・反対3"
+        },
+        {
+          "id": "2026-03-regular1-6",
+          "number": "議案第7号",
+          "title": "海老名市職員の定数条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-7",
+          "number": "議案第8号",
+          "title": "海老名市一般職の職員の給与に関する条例及び海老名市一般職の職員の定年等に関する条例等の一部を改正する等の条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-8",
+          "number": "議案第9号",
+          "title": "海老名市行政手続条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-9",
+          "number": "議案第10号",
+          "title": "海老名市市税条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-10",
+          "number": "議案第11号",
+          "title": "海老名市国民健康保険税賦課徴収条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成16・反対3",
+          "summary": "子ども・子育て支援金制度創設に伴う国民健康保険税の見直しに関連する改正（国保運営協議会資料で令和8年度から段階的に税率等を上げる見込みが示されている）。"
+        },
+        {
+          "id": "2026-03-regular1-11",
+          "number": "議案第12号",
+          "title": "海老名市介護保険条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-12",
+          "number": "議案第13号",
+          "title": "海老名市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成16・反対3"
+        },
+        {
+          "id": "2026-03-regular1-13",
+          "number": "議案第14号",
+          "title": "海老名市特定教育・保育施設及び特定地域型保育事業の保育料を定める条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-14",
+          "number": "議案第15号",
+          "title": "海老名市市営住宅条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成16・反対3"
+        },
+        {
+          "id": "2026-03-regular1-15",
+          "number": "議案第16号",
+          "title": "海老名市火災予防条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-16",
+          "number": "議案第17号",
+          "title": "海老名市学校給食費に関する条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成16・反対3",
+          "summary": "小学校給食費の負担軽減・無償化をめぐり一般質問でも複数議員が取り上げた案件に関連する条例改正。"
+        },
+        {
+          "id": "2026-03-regular1-17",
+          "number": "議案第18号",
+          "title": "工事請負契約の変更について（（仮称）障がい者ケアセンター建設工事（建築））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成18・反対1"
+        },
+        {
+          "id": "2026-03-regular1-18",
+          "number": "議案第19号",
+          "title": "工事請負契約の変更について（（仮称）障がい者ケアセンター建設工事（機械設備））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成18・反対1"
+        },
+        {
+          "id": "2026-03-regular1-19",
+          "number": "議案第20号",
+          "title": "工事請負契約の変更について（（仮称）障がい者ケアセンター建設工事（電気設備））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成18・反対1"
+        },
+        {
+          "id": "2026-03-regular1-20",
+          "number": "議案第21号",
+          "title": "市道の路線廃止について（市道712号線ほか1路線）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成17・反対2",
+          "discussion": "上郷河原口線開通に伴う側道・図書館駐車場周辺の道路形態変更に関連し、歩行者道路としての利用等が委員会で問われた（議会だより第219号3面）。"
+        },
+        {
+          "id": "2026-03-regular1-21",
+          "number": "議案第22号",
+          "title": "市道の路線認定について（市道712号線）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-22",
+          "number": "議案第23号",
+          "title": "人権擁護委員の推薦につき意見を求めることについて",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-23",
+          "number": "議案第24号",
+          "title": "人権擁護委員の推薦につき意見を求めることについて",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-24",
+          "number": "議案第25号",
+          "title": "人権擁護委員の推薦につき意見を求めることについて",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-25",
+          "number": "議案第26号",
+          "title": "令和7年度海老名市一般会計補正予算（第11号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-26",
+          "number": "議案第27号",
+          "title": "令和7年度海老名市一般会計補正予算（第12号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-27",
+          "number": "議案第28号",
+          "title": "令和7年度海老名市国民健康保険事業特別会計補正予算（第4号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-28",
+          "number": "議案第29号",
+          "title": "令和8年度海老名市一般会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成16・反対3",
+          "summary": "一般会計617億1,100万円（前年度593億2,900万円、+23億8,200万円・+4.0％、5年連続過去最大と報道・議会だより）。特別会計262億5,849万7千円（+5.4％）、企業会計51億8,458万2千円（+6.6％）、全会計合計931億5,407万9千円（+4.5％）。市税約283億8,751万円（+4.0％、個人市民税+9.8％・固定資産税+2.3％、法人市民税-14.9％）。",
+          "discussion": "予算討論は5会派代表。賛成側は人口増加・地価上昇による税収、自治会推進条例、障がい者地域活動センターよつば供用開始、教材費無償化・修学旅行費用補助拡充、海老名駅東口自由通路延伸・中新田丸田地区整備、企業立地促進を評価。反対は3人で、国保・後期高齢者予算と連動して分かれた。"
+        },
+        {
+          "id": "2026-03-regular1-29",
+          "number": "議案第30号",
+          "title": "令和8年度海老名市国民健康保険事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成16・反対3",
+          "summary": "119億1,586万9千円（前年度比+2.2％）。"
+        },
+        {
+          "id": "2026-03-regular1-30",
+          "number": "議案第31号",
+          "title": "令和8年度海老名市介護保険事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0",
+          "summary": "112億7,327万3千円（+6.8％）。"
+        },
+        {
+          "id": "2026-03-regular1-31",
+          "number": "議案第32号",
+          "title": "令和8年度海老名市後期高齢者医療事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成16・反対3",
+          "summary": "30億5,835万9千円（+13.2％）。"
+        },
+        {
+          "id": "2026-03-regular1-32",
+          "number": "議案第33号",
+          "title": "令和8年度海老名市公共用地先行取得事業特別会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0",
+          "summary": "1,099万6千円（ほぼ前年同額）。"
+        },
+        {
+          "id": "2026-03-regular1-33",
+          "number": "議案第34号",
+          "title": "令和8年度海老名市公共下水道事業会計予算",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0",
+          "summary": "企業会計51億8,458万2千円（+6.6％）。"
+        },
+        {
+          "id": "2026-03-regular1-34",
+          "number": "議案第35号",
+          "title": "令和7年度海老名市一般会計補正予算（第13号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-35",
+          "number": "議案第36号",
+          "title": "令和7年度海老名市国民健康保険事業特別会計補正予算（第5号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-36",
+          "number": "議案第37号",
+          "title": "令和8年度海老名市一般会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-03-regular1-37",
+          "number": "決議案第1号",
+          "title": "武力行使に抗議し、緊迫化する中東情勢の早期沈静化を求める決議",
+          "result": "原案可決（賛成多数）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/g07_iken.asp",
+          "vote": "賛成18・反対1",
+          "summary": "米国・イスラエルの武力行使に抗議し、関係国に外交努力と早期沈静化を求める議員提出決議。"
+        },
+        {
+          "id": "2026-03-regular1-38",
+          "number": "陳情第8-1号",
+          "title": "新宿区において顕在化した事例を受けて、政党機関紙の庁舎内勧誘行為に関する早期の実態把握と再発防止を求める陳情",
+          "result": "趣旨了承（総務常任委員会、3月6日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB809_12.pdf"
+        },
+        {
+          "id": "2026-03-regular1-39",
+          "number": "陳情第8-2号",
+          "title": "多様な市民の声を議会に届けるために議員定数を削減しないことを求める陳情",
+          "result": "結論に至らず（議会改革特別委員会、3月10日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB809_12.pdf",
+          "discussion": "後の9月定例会で議員定数22人から20人への削減が可決される前段の陳情。委員会では結論に至らなかった。"
+        }
+      ],
+      "questions": [
+        {
+          "member": "森英之",
+          "kind": "一般質問",
+          "topic": "小学校における学校給食費負担軽減について／市政アンケート調査から見える課題と解決策について"
+        },
+        {
+          "member": "大下久美",
+          "kind": "一般質問",
+          "topic": "小学校給食費無償化について／成人用ワクチン手帳の導入について／高齢者の補聴器購入の助成について"
+        },
+        {
+          "member": "倉橋正美",
+          "kind": "一般質問",
+          "topic": "県央東部消防指令センターの運用開始と消防の広域化について／防災対策について／河原口高水敷（仮称）スポーツ・コミュニティ広場の進捗について"
+        },
+        {
+          "member": "松本正幸",
+          "kind": "一般質問",
+          "topic": "県道40号横浜厚木の安全対策について／ららぽーと周辺道路の渋滞対策について／高齢者の移動支援について／生活保護行政について"
+        },
+        {
+          "member": "吉田みな子",
+          "kind": "一般質問",
+          "topic": "配慮が必要な方への災害対応について／LGBTQ＋の方々への支援について／自転車駐輪場利用の負担軽減について／香害への対策と支援について"
+        },
+        {
+          "member": "たち登志子",
+          "kind": "一般質問",
+          "topic": "都市型へ移行する海老名の安全と課題について"
+        },
+        {
+          "member": "三宅紀昭",
+          "kind": "一般質問",
+          "topic": "海老名駅西口市有地を巡る内野市長の利益供与疑惑について"
+        },
+        {
+          "member": "葉梨之紀",
+          "kind": "一般質問",
+          "topic": "予防接種による感染症対策について"
+        },
+        {
+          "member": "星伸一",
+          "kind": "一般質問",
+          "topic": "放課後等デイサービスについて"
+        },
+        {
+          "member": "森下賢人",
+          "kind": "一般質問",
+          "topic": "沿線の発展が続く相模線について／次期海老名市社会教育計画について"
+        },
+        {
+          "member": "ありいあいこ",
+          "kind": "一般質問",
+          "topic": "フルインクルーシブ教育について／公共の在り方について"
+        },
+        {
+          "member": "藤枝ふみひこ",
+          "kind": "一般質問",
+          "topic": "スペシャルサポートルームについて／フードロスについて／自治会が抱える課題について"
+        },
+        {
+          "member": "田中ひろこ",
+          "kind": "一般質問",
+          "topic": "聞こえにくい人への支援について／老々介護と高齢者虐待対策について／参加したくなる自治会への転換について"
+        },
+        {
+          "member": "藤澤菊枝",
+          "kind": "一般質問",
+          "topic": "高齢者の外出支援について／消防団の現状について"
+        },
+        {
+          "member": "戸澤幸雄",
+          "kind": "一般質問",
+          "topic": "高齢者等外出支援事業について／地域での住民情報の扱いについて／公共施設の省エネ対策の進捗状況について"
+        },
+        {
+          "member": "さのるみ",
+          "kind": "一般質問",
+          "topic": "HPVワクチン接種事業について／GIGAスクール構想・1人1台端末について"
+        },
+        {
+          "member": "大塚真樹",
+          "kind": "一般質問",
+          "topic": "認知症施策について／自主防災組織と自治会との連携について"
+        },
+        {
+          "member": "伊佐次雄介",
+          "kind": "一般質問",
+          "topic": "中小企業・小規模事業者への支援策につい／住宅改修補助金について"
+        }
+      ],
+      "sourceUrls": [
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg142_81111.pdf",
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB799_2.pdf",
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB800_3.pdf",
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB809_12.pdf",
+        "https://ebina.gijiroku.com/g07_iken.asp"
+      ],
+      "startDate": "2026-02-24",
+      "endDate": "2026-03-26",
+      "notes": "一般質問は公式通告項目の掲載で、答弁要旨は議会だよりの抽出精度のため未掲載です。"
+    },
+    {
+      "id": "2026-04-extra2",
+      "name": "令和8年第2回臨時会",
+      "type": "臨時会",
+      "status": "held",
+      "overview": "専決処分承認2件と学校空調・外装工事等の契約5件。河原口高水敷スポーツ・コミュニティ広場工事変更は反対2人、その他はほぼ全員賛成。",
+      "bills": [
+        {
+          "id": "2026-04-extra2-1",
+          "number": "報告第2号",
+          "title": "専決処分の承認を求めることについて（海老名市市税条例及び海老名市アメリカ合衆国軍隊の構成員等が所有する軽自動車等に対する軽自動車税の種別割の賦課徴収の特例に関する条例の一部を改正する条例）",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg143_8-2.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-04-extra2-2",
+          "number": "報告第3号",
+          "title": "専決処分の承認を求めることについて（海老名市国民健康保険税賦課徴収条例の一部を改正する条例の一部を改正する条例）",
+          "result": "承認",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg143_8-2.pdf",
+          "vote": "賛成18・反対1"
+        },
+        {
+          "id": "2026-04-extra2-3",
+          "number": "議案第38号",
+          "title": "物品の取得について（（仮称）障がい者ケアセンター運営用備品）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg143_8-2.pdf",
+          "vote": "賛成18・反対1"
+        },
+        {
+          "id": "2026-04-extra2-4",
+          "number": "議案第39号",
+          "title": "工事請負契約の締結について（海老名市立有鹿小学校校舎空調改修工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg143_8-2.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-04-extra2-5",
+          "number": "議案第40号",
+          "title": "工事請負契約の締結について（海老名市立有鹿小学校校舎外装改修工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg143_8-2.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-04-extra2-6",
+          "number": "議案第41号",
+          "title": "工事請負契約の締結について（海老名市立有馬小学校ほか1校屋内運動場外装改修工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg143_8-2.pdf",
+          "vote": "賛成19・反対0"
+        },
+        {
+          "id": "2026-04-extra2-7",
+          "number": "議案第42号",
+          "title": "工事請負契約の変更について（河原口高水敷「（仮称）スポーツ・コミュニティ広場」整備工事（第一工区））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg143_8-2.pdf",
+          "vote": "賛成17・反対2"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg143_8-2.pdf",
+        "https://ebina.gijiroku.com/g07_gian_sanpi.asp"
+      ],
+      "startDate": "2026-04-22",
+      "endDate": "2026-04-22"
+    },
+    {
+      "id": "2026-06-regular2",
+      "name": "令和8年第2回定例会",
+      "type": "定例会",
+      "status": "held",
+      "overview": "繰越計算書報告5件、条例改正・物品取得（教育用タブレット等）・今泉中学校増築校舎契約・一般会計補正予算（第2号）。入管法改正に伴う関係条例整理と地方税財政意見書のみ反対1人で、他は全員賛成（欠席2人）。一般質問では海老名駅西口市有地をめぐる市長への利益供与疑惑が前回に続き問われた（公式一般質問項目リリース）。",
+      "bills": [
+        {
+          "id": "2026-06-regular2-1",
+          "number": "報告第4号",
+          "title": "継続費繰越計算書について（（仮称）海老名市文化交流拠点施設整備事業費ほか4件）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf"
+        },
+        {
+          "id": "2026-06-regular2-2",
+          "number": "報告第5号",
+          "title": "公共下水道事業会計継続費繰越計算書について（国分一号幹線排水路改修事業費ほか3件）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf"
+        },
+        {
+          "id": "2026-06-regular2-3",
+          "number": "報告第6号",
+          "title": "繰越明許費繰越計算書について（道路パトロール車購入ほか20件）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf"
+        },
+        {
+          "id": "2026-06-regular2-4",
+          "number": "報告第7号",
+          "title": "公共下水道事業会計予算繰越計算書について（汚水管渠整備事業費）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf"
+        },
+        {
+          "id": "2026-06-regular2-5",
+          "number": "報告第8号",
+          "title": "事故繰越し繰越計算書について（市道332号線拡幅整備事業に係る用地取得及び補償等（明許分））",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf"
+        },
+        {
+          "id": "2026-06-regular2-6",
+          "number": "議案第43号",
+          "title": "海老名市一般職の職員の特殊勤務手当に関する条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-06-regular2-7",
+          "number": "議案第44号",
+          "title": "海老名市立コミュニティセンター条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-06-regular2-8",
+          "number": "議案第45号",
+          "title": "物品の取得について（資器材搬送車）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-06-regular2-9",
+          "number": "議案第46号",
+          "title": "物品の取得について（高規格救急自動車）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-06-regular2-10",
+          "number": "議案第47号",
+          "title": "物品の取得について（令和8年度教育用タブレット端末（ChromeOS）等）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-06-regular2-11",
+          "number": "議案第48号",
+          "title": "物品の取得について（令和8年度教育用タブレット端末（iPadOS）等）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-06-regular2-12",
+          "number": "議案第49号",
+          "title": "令和8年度海老名市一般会計補正予算（第2号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-06-regular2-13",
+          "number": "議案第50号",
+          "title": "出入国管理及び難民認定法等の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf",
+          "vote": "賛成17・反対1"
+        },
+        {
+          "id": "2026-06-regular2-14",
+          "number": "議案第51号",
+          "title": "工事請負契約の締結について（海老名市立今泉中学校増築校舎整備事業）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf",
+          "vote": "賛成18・反対0",
+          "summary": "児童生徒数増加に対応する今泉小・中学校増築校舎整備（当初予算で今泉小・中増築13億1,500万円と広報えびなに記載）に関連する契約。"
+        },
+        {
+          "id": "2026-06-regular2-15",
+          "number": "意見書案第1号",
+          "title": "地方税財政制度における新たな行政課題への的確な対応を求める意見書",
+          "result": "原案可決（賛成多数）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/g07_iken.asp",
+          "vote": "賛成17・反対1"
+        }
+      ],
+      "questions": [
+        {
+          "member": "森英之",
+          "kind": "一般質問",
+          "topic": "生成AI活用と利用ルールの整備について／企業立地の促進について／稼ぐ自治体の視点での戦略と連携について"
+        },
+        {
+          "member": "大下久美",
+          "kind": "一般質問",
+          "topic": "厚木駅跨線人道橋バリアフリー化について／不登校児等の学校健康診断について／犯罪を未然に防ぐまちづくりについて"
+        },
+        {
+          "member": "倉橋正美",
+          "kind": "一般質問",
+          "topic": "世界情勢による公共工事等への影響について／河原口高水敷（仮称）スポーツ・コミュニティ広場の進捗について／多様な避難者を想定した実践的な防災訓練について"
+        },
+        {
+          "member": "松本正幸",
+          "kind": "一般質問",
+          "topic": "中東情勢・物価高騰の市内業者への影響と支援について／訪問介護事業所の現状と支援のあり方について／生活保護制度のあり方について"
+        },
+        {
+          "member": "吉田みな子",
+          "kind": "一般質問",
+          "topic": "原油高とナフサ不足における影響と対策について／田んぼを残し活かしたまちづくりについて／LGBTQ＋支援について"
+        },
+        {
+          "member": "藤枝ふみひこ",
+          "kind": "一般質問",
+          "topic": "子どもたちの見守りについて"
+        },
+        {
+          "member": "三宅紀昭",
+          "kind": "一般質問",
+          "topic": "海老名駅西口市有地を巡る内野市長の親しい関係者への利益供与疑惑について"
+        },
+        {
+          "member": "大塚真樹",
+          "kind": "一般質問",
+          "topic": "フルインクルーシブ教育について／農業について"
+        },
+        {
+          "member": "星伸一",
+          "kind": "一般質問",
+          "topic": "海老名市障がい者サポートセンターの役割と方向性について／親亡き後を見据えた肢体不自由者支援について"
+        },
+        {
+          "member": "ありいあいこ",
+          "kind": "一般質問",
+          "topic": "HSP・HSCについて／民生委員について"
+        },
+        {
+          "member": "たち登志子",
+          "kind": "一般質問",
+          "topic": "住まいの安全に関わる課題の把握と対応について"
+        },
+        {
+          "member": "田中ひろこ",
+          "kind": "一般質問",
+          "topic": "You Busとえび～くるの実証運行について／障がい者とその家族への支援について／農地保全と温暖化対策の両立について"
+        },
+        {
+          "member": "葉梨之紀",
+          "kind": "一般質問",
+          "topic": "海老名市におけるグローバル化とデジタル化について"
+        },
+        {
+          "member": "戸澤幸雄",
+          "kind": "一般質問",
+          "topic": "えび～くるの現状について／障がい者の就労について／空き家・空地の対策について"
+        },
+        {
+          "member": "さのるみ",
+          "kind": "一般質問",
+          "topic": "子どもの安全確保と教育の根本について／LGBTQに関する教育行政について"
+        },
+        {
+          "member": "森下賢人",
+          "kind": "一般質問",
+          "topic": "工事の発注について"
+        }
+      ],
+      "sourceUrls": [
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg147_0618.pdf",
+        "https://ebina.gijiroku.com/g07_iken.asp",
+        "https://www.city.ebina.kanagawa.jp/koho/1007115/press/1018489/1019020/1019042.html"
+      ],
+      "startDate": "2026-06-02",
+      "endDate": "2026-06-18",
+      "notes": "一般質問は公式通告項目の掲載で、答弁要旨は議会だよりの抽出精度のため未掲載です。"
+    },
+    {
+      "id": "2026-07-extra3",
+      "name": "令和8年第3回臨時会",
+      "type": "臨時会",
+      "status": "held",
+      "overview": "中新田近隣公園整備工事契約（反対1人）と有鹿小学校空調改修工事変更（全員賛成、欠席2人）の2件のみ。",
+      "bills": [
+        {
+          "id": "2026-07-extra3-1",
+          "number": "議案第52号",
+          "title": "工事請負契約の締結について（（仮称）中新田近隣公園整備工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg148_0723.pdf",
+          "vote": "賛成17・反対1"
+        },
+        {
+          "id": "2026-07-extra3-2",
+          "number": "議案第53号",
+          "title": "工事請負契約の変更について（海老名市立有鹿小学校校舎空調改修工事）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg148_0723.pdf",
+          "vote": "賛成18・反対0"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg148_0723.pdf",
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf"
+      ],
+      "startDate": "2026-07-23",
+      "endDate": "2026-07-23"
+    },
+    {
+      "id": "2026-09-regular3",
+      "name": "令和8年第3回定例会",
+      "type": "定例会",
+      "status": "held",
+      "overview": "最大の争点は令和7年度一般会計決算の本市初不認定。農業振興対策事業補助金の書類改ざん等不適切事務処理が原因で、市長・副市長給与減額条例も反対6人で可決。議員定数22→20人削減が賛成多数で可決、三宅紀昭議員への陳謝懲罰、特別市法制化反対・非核三原則意見書、政務活動費返還説明責任決議も可決。他5会計決算は認定。9月30日採決分の議員別賛否は公式PDFに公表されているが、テキスト抽出で○/●記号が判別できない案件は賛否数を記載せず留保した。",
+      "bills": [
+        {
+          "id": "2026-09-regular3-1",
+          "number": "報告第9号",
+          "title": "継続費精算報告について（えびなこどもセンター空調改修事業費ほか2件）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf"
+        },
+        {
+          "id": "2026-09-regular3-2",
+          "number": "報告第10号",
+          "title": "令和7年度決算に基づく健全化判断比率等について",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf"
+        },
+        {
+          "id": "2026-09-regular3-3",
+          "number": "報告第11号",
+          "title": "債権の放棄について（保育所延長保育料ほか2件）",
+          "result": "報告",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf"
+        },
+        {
+          "id": "2026-09-regular3-4",
+          "number": "議案第54号",
+          "title": "海老名市長等常勤の特別職の給与に関する条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "vote": "賛成12・反対6",
+          "summary": "農業振興対策事業補助金の不適切事務処理等を受けた責任として、市長給料30％（もと50％）・副市長10％を3か月間減額する改正（議会だより第221号2面の記載範囲）。",
+          "discussion": "市長・副市長の責任の取り方、職員不祥事の再発防止と組織立て直しが問われ、反対6人と大きく分かれた。"
+        },
+        {
+          "id": "2026-09-regular3-5",
+          "number": "議案第55号",
+          "title": "海老名市職員の公益的法人等への派遣等に関する条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf"
+        },
+        {
+          "id": "2026-09-regular3-6",
+          "number": "議案第56号",
+          "title": "海老名市立障がい者地域活動センター設置条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "vote": "賛成15・反対3"
+        },
+        {
+          "id": "2026-09-regular3-7",
+          "number": "議案第57号",
+          "title": "市道の路線廃止について（市道1389号線ほか1路線）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "vote": "賛成17・反対1"
+        },
+        {
+          "id": "2026-09-regular3-8",
+          "number": "議案第58号",
+          "title": "市道の路線認定について（市道1389号線ほか2路線）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "vote": "賛成17・反対1"
+        },
+        {
+          "id": "2026-09-regular3-9",
+          "number": "議案第59号",
+          "title": "令和7年度海老名市公共下水道事業会計未処分利益剰余金の処分について",
+          "result": "原案可決（全員賛成）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-09-regular3-10",
+          "number": "議案第60号",
+          "title": "海老名市教育委員会委員の任命につき同意を求めることについて",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "vote": "賛成14・反対4"
+        },
+        {
+          "id": "2026-09-regular3-11",
+          "number": "議案第61号",
+          "title": "海老名市監査委員の選任につき同意を求めることについて",
+          "result": "同意（全員賛成）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "vote": "賛成18・反対0",
+          "summary": "髙橋裕一郎氏を新たに監査委員に選任することへの同意（議会だより第221号）。"
+        },
+        {
+          "id": "2026-09-regular3-12",
+          "number": "議案第62号",
+          "title": "人権擁護委員の推薦につき意見を求めることについて",
+          "result": "同意（全員賛成）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-09-regular3-13",
+          "number": "議案第63号",
+          "title": "令和8年度海老名市一般会計補正予算（第3号）",
+          "result": "原案可決（賛成多数）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "summary": "河原口高水敷スポーツ・コミュニティ広場整備事業費の増額、大谷・杉久保地区公園整備、駐車場使用料設定等が委員会で問われた補正予算（議会だより第221号）。"
+        },
+        {
+          "id": "2026-09-regular3-14",
+          "number": "認定第1号",
+          "title": "令和7年度海老名市一般会計歳入歳出決算認定について",
+          "result": "不認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "summary": "歳入645億1,811万1,585円（+12.0％）、歳出615億7,607万2,440円（+10.7％）、差引29億4,203万9,145円。本市初の一般会計決算不認定。",
+          "discussion": "農業振興対策事業補助金（集出荷車両更新事業）で申請書類の日付改ざん・交付要件を満たさない前年度更新車両への交付など不適切事務処理が判明し、監査委員も執行手続きは明らかに不適法と指摘。討論では再発防止・返還・説明責任を求める反対と、重点事業の成果を評価しつつ改善を求める賛成に分かれ、不認定となった。市長は地方自治法に基づき措置を議会報告・公表する義務を負う。"
+        },
+        {
+          "id": "2026-09-regular3-15",
+          "number": "認定第2号",
+          "title": "令和7年度海老名市国民健康保険事業特別会計歳入歳出決算認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "summary": "歳入120億7,717万9,167円、歳出120億4,098万8,294円。"
+        },
+        {
+          "id": "2026-09-regular3-16",
+          "number": "認定第3号",
+          "title": "令和7年度海老名市介護保険事業特別会計歳入歳出決算認定について",
+          "result": "認定（全員賛成）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "summary": "歳入108億2,024万1,141円、歳出103億2,691万3,131円。"
+        },
+        {
+          "id": "2026-09-regular3-17",
+          "number": "認定第4号",
+          "title": "令和7年度海老名市後期高齢者医療事業特別会計歳入歳出決算認定について",
+          "result": "認定",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "summary": "歳入28億3,112万2,238円、歳出24億9,542万5,566円。"
+        },
+        {
+          "id": "2026-09-regular3-18",
+          "number": "認定第5号",
+          "title": "令和7年度海老名市公共用地先行取得事業特別会計歳入歳出決算認定について",
+          "result": "認定（全員賛成）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "summary": "歳入1,111万8,600円、歳出1,099万4,600円。"
+        },
+        {
+          "id": "2026-09-regular3-19",
+          "number": "認定第6号",
+          "title": "令和7年度海老名市公共下水道事業会計決算認定について",
+          "result": "認定（全員賛成）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "summary": "企業会計歳入42億2,714万404円、歳出45億9,560万3,104円。"
+        },
+        {
+          "id": "2026-09-regular3-20",
+          "number": "議員提出議案第1号",
+          "title": "海老名市議会議員定数条例の一部改正について",
+          "result": "原案可決（賛成多数）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+          "summary": "議員定数を現行22人から2人削減し20人とする議員提出議案。次の一般選挙から適用。",
+          "discussion": "提案側は人口規模・近隣自治体・委員会構成（3常任委員会を6〜7人で構成）・議会改革特別委員会での検討を根拠に適正化を主張。反対側は市民の声が届きにくくなる、多様な意見反映と監視機能、市民アンケートや意見聴取の不足を指摘。3月陳情第8-2号（定数削減しないことを求める）は結論に至らなかった経緯がある。"
+        },
+        {
+          "id": "2026-09-regular3-21",
+          "number": "議案第64号",
+          "title": "令和8年度海老名市一般会計補正予算（第4号）",
+          "result": "原案可決（全員賛成）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf"
+        },
+        {
+          "id": "2026-09-regular3-22",
+          "number": "意見書案第2号",
+          "title": "非核三原則の堅持及び核兵器禁止条約第1回再検討会議へのオブザーバー参加を求める意見書",
+          "result": "原案可決（賛成多数）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/g07_iken.asp"
+        },
+        {
+          "id": "2026-09-regular3-23",
+          "number": "意見書案第3号",
+          "title": "特別市の法制化反対を求める意見書",
+          "result": "原案可決（全員賛成）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/g07_iken.asp",
+          "summary": "大都市が都道府県から独立する特別市の法制化に反対する意見書。県内市町村長の要望活動とも連動する論点。"
+        },
+        {
+          "id": "2026-09-regular3-24",
+          "number": "決議案第2号",
+          "title": "令和6年度政務活動費の返還事案について説明責任を果たすことを求める決議",
+          "result": "原案可決（全員賛成）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/g07_iken.asp"
+        },
+        {
+          "id": "2026-09-regular3-25",
+          "number": "懲罰動議",
+          "title": "三宅紀昭議員に対する懲罰動議",
+          "result": "陳謝の懲罰（賛成多数）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf",
+          "summary": "9月16日一般質問での発言が会議規則の「他人の私生活にわたる言論をしてはならない」「議会の品位を重んじなければならない」等に抵触するとして懲罰特別委員会を設置し、9月30日に陳謝の懲罰を科すことを決定。本会議で陳謝文を読み上げた（議会だより第221号4面）。"
+        },
+        {
+          "id": "2026-09-regular3-26",
+          "number": "陳情第8-8号",
+          "title": "公共施設の利用料金に関する陳情書",
+          "result": "趣旨不了承（総務常任委員会、9月8日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf"
+        },
+        {
+          "id": "2026-09-regular3-27",
+          "number": "陳情第8-9号",
+          "title": "国による義務教育財源の保障、教育の機会均等と水準の維持・向上並びにゆきとどいた教育の実現を求める陳情",
+          "result": "全議員に写し配布（郵送陳情・意見書提出を求める陳情のため、8月20日配布）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf"
+        },
+        {
+          "id": "2026-09-regular3-28",
+          "number": "陳情第8-10号",
+          "title": "令和9年度における「障害者の医療費助成制度」に関する陳情書",
+          "result": "全議員に写し配布（郵送陳情・意見書提出を求める陳情のため、8月20日配布）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf"
+        },
+        {
+          "id": "2026-09-regular3-29",
+          "number": "陳情第8-11号",
+          "title": "令和9年度における「透析患者の通院への助成」に関する陳情書",
+          "result": "全議員に写し配布（郵送陳情・意見書提出を求める陳情のため、8月20日配布）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf"
+        },
+        {
+          "id": "2026-09-regular3-30",
+          "number": "陳情第8-12号",
+          "title": "非核三原則の尊重と堅持を求める意見書を国に提出することを求める陳情書",
+          "result": "全議員に写し配布（郵送陳情・意見書提出を求める陳情のため、8月20日配布）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf"
+        },
+        {
+          "id": "2026-09-regular3-31",
+          "number": "陳情第8-13号",
+          "title": "日本政府及び国会に「非核三原則の堅持及び核兵器禁止条約再検討会議へのオブザーバー参加を求める意見書」の提出を求める陳情書",
+          "result": "全議員に写し配布（郵送陳情・意見書提出を求める陳情のため、8月20日配布）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf"
+        },
+        {
+          "id": "2026-09-regular3-32",
+          "number": "陳情第8-14号",
+          "title": "国に対し、OTC類似薬の追加負担の実施を見送ることを求める意見書提出の陳情",
+          "result": "全議員に写し配布（郵送陳情・意見書提出を求める陳情のため、8月20日配布）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf"
+        }
+      ],
+      "questions": [
+        {
+          "member": "倉橋正美",
+          "kind": "一般質問",
+          "topic": "市民の信頼に応える市政運営と組織の立て直しについて／大規模災害に備えた危機管理体制の強化について／厚木市との広域連携について"
+        },
+        {
+          "member": "大下久美",
+          "kind": "一般質問",
+          "topic": "災害に備えた市の防災施策について／子育て支援について"
+        },
+        {
+          "member": "大塚真樹",
+          "kind": "一般質問",
+          "topic": "農業振興対策事業補助金に係る農業従事者への対応について"
+        },
+        {
+          "member": "松本正幸",
+          "kind": "一般質問",
+          "topic": "農業振興対策事業補助金について／防災対策について／公共施設の予約システムの運用について"
+        },
+        {
+          "member": "吉田みな子",
+          "kind": "一般質問",
+          "topic": "農業振興対策事業補助金不適切処理の原因究明と今後の改善について／生活困窮者に寄り添った支援と生活保護を取り巻く貧困ビジネスについて／学校施設における車いす対応について"
+        },
+        {
+          "member": "藤枝ふみひこ",
+          "kind": "一般質問",
+          "topic": "豪雨災害について／フルインクルーシブ教育について"
+        },
+        {
+          "member": "さのるみ",
+          "kind": "一般質問",
+          "topic": "杉久保北の土地・建物利用と安全確保について／農業振興対策事業補助金の全容解明と市の責任について"
+        },
+        {
+          "member": "森下賢人",
+          "kind": "一般質問",
+          "topic": "東海道新幹線（仮称）倉見新駅について／国際園芸博覧会の児童生徒に向けた対応について"
+        },
+        {
+          "member": "星伸一",
+          "kind": "一般質問",
+          "topic": "周産期グリーフケアについて／小学校へのウォータークーラーの導入について"
+        },
+        {
+          "member": "ありいあいこ",
+          "kind": "一般質問",
+          "topic": "ごみ出しが困難な方への支援について／弥生橋の歩道設置について"
+        },
+        {
+          "member": "たち登志子",
+          "kind": "一般質問",
+          "topic": "待機児童の解消と多様な保育の受け皿について／大雨による市街地の浸水と雨水排水対策について／不適切な補助金事務を踏まえた抜本的な組織改革と信頼回復について"
+        },
+        {
+          "member": "三宅紀昭",
+          "kind": "一般質問",
+          "topic": "保育園の不足問題について／農業振興対策事業補助金について／内野市長のパワハラについて／内野市長と腎健クリニックとの関係について"
+        },
+        {
+          "member": "森英之",
+          "kind": "一般質問",
+          "topic": "災害時の庁舎の業務継続と災害情報伝達の高度化について／持続可能な財政運営と「まちづくり第2ステージ」の財源戦略について／事業・計画を実現する職員の現場理解と情報共有について"
+        },
+        {
+          "member": "戸澤幸雄",
+          "kind": "一般質問",
+          "topic": "市が交付する補助金事業について／将来の人口動態について"
+        },
+        {
+          "member": "田中ひろこ",
+          "kind": "一般質問",
+          "topic": "農業振興対策事業補助金不適切処理問題について"
+        }
+      ],
+      "sourceUrls": [
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg154_giketukekkatokakukojinnosannpinojyoukyou.pdf",
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB823_2.pdf",
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB825_4.pdf",
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf",
+        "https://ebina.gijiroku.com/g07_iken.asp"
+      ],
+      "startDate": "2026-08-27",
+      "endDate": "2026-09-30",
+      "notes": "一般質問は公式通告項目の掲載で、答弁要旨は議会だよりの抽出精度のため未掲載です。"
+    },
+    {
+      "id": "2026-11-extra4",
+      "name": "令和8年第4回臨時会",
+      "type": "臨時会",
+      "status": "held",
+      "overview": "正副議長選挙（議長 倉橋正美氏、副議長 大塚真樹氏を選出）と、議員報酬特例・報酬条例改正、一般職給与条例改正、障がい者ケアセンター契約変更、補正予算5件、監査委員同意。報酬条例改正は反対4人、一般会計補正予算（第5号）は反対3人。",
+      "bills": [
+        {
+          "id": "2026-11-extra4-1",
+          "number": "議員提出議案第2号",
+          "title": "海老名市議会の議員報酬等の特例に関する条例の制定について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-11-extra4-2",
+          "number": "議員提出議案第3号",
+          "title": "海老名市議会議員の議員報酬、費用弁償及び期末手当に関する条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成14・反対4"
+        },
+        {
+          "id": "2026-11-extra4-3",
+          "number": "議案第65号",
+          "title": "海老名市一般職の職員の給与に関する条例及び海老名市一般職の任期付職員の採用等に関する条例の一部改正について",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-11-extra4-4",
+          "number": "議案第66号",
+          "title": "工事請負契約の変更について（（仮称）障がい者ケアセンター建設工事（建築））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成17・反対1"
+        },
+        {
+          "id": "2026-11-extra4-5",
+          "number": "議案第67号",
+          "title": "工事請負契約の変更について（（仮称）障がい者ケアセンター建設工事（機械設備））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成17・反対1"
+        },
+        {
+          "id": "2026-11-extra4-6",
+          "number": "議案第68号",
+          "title": "工事請負契約の変更について（（仮称）障がい者ケアセンター建設工事（電気設備））",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成17・反対1"
+        },
+        {
+          "id": "2026-11-extra4-7",
+          "number": "議案第69号",
+          "title": "市道の路線廃止について（市道417号線）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成15・反対3"
+        },
+        {
+          "id": "2026-11-extra4-8",
+          "number": "議案第70号",
+          "title": "市道の路線認定について（市道417号線）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成15・反対3"
+        },
+        {
+          "id": "2026-11-extra4-9",
+          "number": "議案第71号",
+          "title": "令和8年度海老名市一般会計補正予算（第5号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成15・反対3"
+        },
+        {
+          "id": "2026-11-extra4-10",
+          "number": "議案第72号",
+          "title": "令和8年度海老名市国民健康保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-11-extra4-11",
+          "number": "議案第73号",
+          "title": "令和8年度海老名市介護保険事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-11-extra4-12",
+          "number": "議案第74号",
+          "title": "令和8年度海老名市後期高齢者医療事業特別会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-11-extra4-13",
+          "number": "議案第75号",
+          "title": "令和8年度海老名市公共下水道事業会計補正予算（第1号）",
+          "result": "原案可決",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-11-extra4-14",
+          "number": "議案第76号",
+          "title": "海老名市監査委員の選任につき同意を求めることについて",
+          "result": "同意",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+          "vote": "賛成17・反対0"
+        }
+      ],
+      "questions": [],
+      "sourceUrls": [
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg155_giketsukekktosanpinojyoukyou.pdf",
+        "https://www.city.ebina.kanagawa.jp/_res/projects/default_project/_page_/001/019/424/1111release.pdf"
+      ],
+      "startDate": "2026-11-11",
+      "endDate": "2026-11-11"
+    },
+    {
+      "id": "2026-12-regular4",
+      "name": "令和8年第4回定例会",
+      "type": "定例会",
+      "status": "ongoing",
+      "overview": "調査時点（2026-12-13）で会期中。12月2日に委員会付託省略の7件（議案第80・85・87・88・89・91・95号）が可決・同意され、東口自由通路電線共同溝委託のみ反対2人。残り12件は常任委員会審査を経て12月18日採決予定。文化交流拠点第1期契約、農業補助金返還和解、指定管理者指定、補正予算が主要論点。未議決分の議案名は公式会議結果（初日分）に未掲載のため議員ブログで確認し、公式再確認が必要。",
+      "bills": [
+        {
+          "id": "2026-12-regular4-1",
+          "number": "議案第77号",
+          "title": "海老名市市税条例の一部改正について",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        },
+        {
+          "id": "2026-12-regular4-2",
+          "number": "議案第78号",
+          "title": "海老名市国民健康保険条例の一部改正について",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        },
+        {
+          "id": "2026-12-regular4-3",
+          "number": "議案第79号",
+          "title": "海老名市都市公園条例の一部改正について",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        },
+        {
+          "id": "2026-12-regular4-4",
+          "number": "議案第80号",
+          "title": "海老名市海老名駅自由通路設置条例の一部改正について",
+          "result": "原案可決（12月2日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg156_R8.12.2kekka%20.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-12-regular4-5",
+          "number": "議案第81号",
+          "title": "海老名市火災予防条例の一部改正について",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        },
+        {
+          "id": "2026-12-regular4-6",
+          "number": "議案第82号",
+          "title": "指定管理者の指定について（海老名運動公園・北部公園・中野公園・海老名市立スポーツ施設）",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        },
+        {
+          "id": "2026-12-regular4-7",
+          "number": "議案第83号",
+          "title": "指定管理者の指定について（海老名駅西口特定公共施設）",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        },
+        {
+          "id": "2026-12-regular4-8",
+          "number": "議案第84号",
+          "title": "指定管理者の指定の期間の変更について（海老名市文化会館・海老名市民ギャラリー）",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        },
+        {
+          "id": "2026-12-regular4-9",
+          "number": "議案第85号",
+          "title": "住居表示の実施並びに町区域の設定及びこれに伴う字区域の変更について",
+          "result": "原案可決（12月2日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg156_R8.12.2kekka%20.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-12-regular4-10",
+          "number": "議案第86号",
+          "title": "工事請負契約の締結について（（仮称）海老名市文化交流拠点第1期施設整備事業（設計・施工一括発注方式））",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html",
+          "summary": "文化交流拠点第1期施設整備の設計・施工一括発注契約。当初予算では文化交流拠点施設整備に1億900万円が計上されていた。",
+          "discussion": "12月8〜10日の常任委員会で質疑され、12月18日本会議で採決予定（調査時点2026-12-13では未議決）。"
+        },
+        {
+          "id": "2026-12-regular4-11",
+          "number": "議案第87号",
+          "title": "工事委託契約の締結について（海老名駅東口自由通路延伸事業に伴う電線共同溝整備等）",
+          "result": "原案可決（12月2日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg156_R8.12.2kekka%20.pdf",
+          "vote": "賛成16・反対2"
+        },
+        {
+          "id": "2026-12-regular4-12",
+          "number": "議案第88号",
+          "title": "市道の路線廃止について（市道1459号線）",
+          "result": "原案可決（12月2日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg156_R8.12.2kekka%20.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-12-regular4-13",
+          "number": "議案第89号",
+          "title": "市道の路線認定について（市道2795号線）",
+          "result": "原案可決（12月2日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg156_R8.12.2kekka%20.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-12-regular4-14",
+          "number": "議案第90号",
+          "title": "令和7年度海老名市農業振興対策事業補助金（集出荷車両更新事業）の返還に係る和解について",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html",
+          "summary": "9月定例会で一般会計決算不認定の原因となった農業振興対策事業補助金（集出荷車両更新事業）の返還に係る和解案。",
+          "discussion": "補助金返還と再発防止・説明責任が争点。12月18日採決予定で調査時点では未議決。"
+        },
+        {
+          "id": "2026-12-regular4-15",
+          "number": "議案第91号",
+          "title": "人権擁護委員の推薦につき意見を求めることについて",
+          "result": "同意（12月2日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg156_R8.12.2kekka%20.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-12-regular4-16",
+          "number": "議案第92号",
+          "title": "令和8年度海老名市一般会計補正予算（第6号）",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        },
+        {
+          "id": "2026-12-regular4-17",
+          "number": "議案第93号",
+          "title": "令和8年度海老名市国民健康保険事業特別会計補正予算（第2号）",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        },
+        {
+          "id": "2026-12-regular4-18",
+          "number": "議案第94号",
+          "title": "令和8年度海老名市介護保険事業特別会計補正予算（第2号）",
+          "result": "審議中（12月18日採決予定）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        },
+        {
+          "id": "2026-12-regular4-19",
+          "number": "議案第95号",
+          "title": "令和8年度海老名市後期高齢者医療事業特別会計補正予算（第2号）",
+          "result": "原案可決（12月2日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg156_R8.12.2kekka%20.pdf",
+          "vote": "賛成18・反対0"
+        }
+      ],
+      "questions": [
+        {
+          "member": "藤澤菊枝",
+          "kind": "一般質問",
+          "topic": "高齢者の外出支援について／災害活動時における消防職員の安全管理について／大谷杉久保近隣公園の進捗について"
+        },
+        {
+          "member": "星伸一",
+          "kind": "一般質問",
+          "topic": "窓口業務の現状と今後のあり方について／学校給食費における保護者負担について"
+        },
+        {
+          "member": "宇田川希",
+          "kind": "一般質問",
+          "topic": "県との連携強化について／大規模校に対する教頭複数配置の実施について／県との連携による道路環境の整備について"
+        },
+        {
+          "member": "松本正幸",
+          "kind": "一般質問",
+          "topic": "個人情報漏洩の現状と対策について／学童保育のあり方について／学校給食費無償化について"
+        },
+        {
+          "member": "ありいあいこ",
+          "kind": "一般質問",
+          "topic": "子どもたちの性と生殖に関する健康と権利を守る教育について／不登校児童生徒の多様な学びの場の保障について／You Busのあり方について"
+        },
+        {
+          "member": "藤枝ふみひこ",
+          "kind": "一般質問",
+          "topic": "ひきこもりの自立支援について"
+        },
+        {
+          "member": "田中ひろこ",
+          "kind": "一般質問",
+          "topic": "移動支援の経費を介護保険財源から支出することの妥当性について／市長の定例会閉会挨拶について"
+        },
+        {
+          "member": "葉梨之紀",
+          "kind": "一般質問",
+          "topic": "健康寿命の延伸について／ノロウイルスへの警戒について"
+        },
+        {
+          "member": "大下久美",
+          "kind": "一般質問",
+          "topic": "高齢者の安心を支える見守り支援について／誰もが投票しやすい環境整備と投票率向上について／子宮頸がんワクチンの定期接種の推進について"
+        },
+        {
+          "member": "森下賢人",
+          "kind": "一般質問",
+          "topic": "地域と学校との連携について／国際園芸博覧会に向けた児童生徒への支援について"
+        },
+        {
+          "member": "吉田みな子",
+          "kind": "一般質問",
+          "topic": "農業補助金の不正処理について／PFAS問題について／今泉中学校の増築棟へのエレベーター設置について"
+        },
+        {
+          "member": "たち登志子",
+          "kind": "一般質問",
+          "topic": "生活環境と道路の安全について／防犯対策と犯罪被害者支援について／交通環境の改善について"
+        },
+        {
+          "member": "さのるみ",
+          "kind": "一般質問",
+          "topic": "本市の農業振興と農地保全について／市内の窃盗被害と防犯対策について"
+        },
+        {
+          "member": "大塚真樹",
+          "kind": "一般質問",
+          "topic": "学校施設再整備計画と今後の学校再編について／大谷杉久保近隣公園について"
+        },
+        {
+          "member": "戸澤幸雄",
+          "kind": "一般質問",
+          "topic": "えび～くるについて／公園について／防災について"
+        },
+        {
+          "member": "三宅紀昭",
+          "kind": "一般質問",
+          "topic": "内野市長の政治姿勢について／SC相模原新スタジアム整備計画について"
+        },
+        {
+          "member": "森英之",
+          "kind": "一般質問",
+          "topic": "市民の情報と行政サービスを守るサイバーセキュリティの確保について／小学生の放課後と夏休みの居場所について／若い世代が参加できる防災訓練について"
+        }
+      ],
+      "sourceUrls": [
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg156_R8.12.2kekka%20.pdf",
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf",
+        "https://www.city.ebina.kanagawa.jp/koho/1007115/press/1018489/1019458/1019481.html",
+        "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+      ],
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-18",
+      "notes": "会期中（12月18日まで予定）。初日可決分以外は審議中で、未議決分の議案名は公式会議結果の公表後に再確認が必要です。一般質問は通告項目のみ掲載しています。"
+    },
+    {
+      "id": "2027-03-regular1",
+      "name": "令和9年第1回定例会",
+      "type": "定例会",
+      "status": "upcoming",
+      "overview": "未開催。公式日程は調査時点で確認できなかったため日付は入れず、議案は空とした。例年2月下旬招集・3月閉会だが推測で記載しない。",
+      "bills": [],
+      "questions": [],
+      "sourceUrls": [
+        "https://ebina.gijiroku.com/g07_gian_sanpi.asp"
+      ]
+    }
+  ],
+  "members": [
+    {
+      "name": "倉橋正美",
+      "role": "議長",
+      "faction": "政進会"
+    },
+    {
+      "name": "藤澤菊枝",
+      "faction": "政進会"
+    },
+    {
+      "name": "森下賢人",
+      "faction": "政進会"
+    },
+    {
+      "name": "松本正幸",
+      "faction": "日本共産党議員団"
+    },
+    {
+      "name": "戸澤幸雄",
+      "faction": "公明党海老名市議員団"
+    },
+    {
+      "name": "宇田川希",
+      "faction": "政進会"
+    },
+    {
+      "name": "永井浩介",
+      "faction": "政進会"
+    },
+    {
+      "name": "田中ひろこ",
+      "faction": "無会派"
+    },
+    {
+      "name": "吉田みな子",
+      "faction": "涼風の会"
+    },
+    {
+      "name": "葉梨之紀",
+      "faction": "政進会"
+    },
+    {
+      "name": "三宅紀昭",
+      "faction": "無会派"
+    },
+    {
+      "name": "たち登志子",
+      "faction": "立憲民主えびな"
+    },
+    {
+      "name": "藤枝ふみひこ",
+      "faction": "立憲民主えびな"
+    },
+    {
+      "name": "鈴木さよ子",
+      "faction": "日本共産党議員団"
+    },
+    {
+      "name": "大下久美",
+      "faction": "公明党海老名市議員団"
+    },
+    {
+      "name": "大塚真樹",
+      "role": "副議長",
+      "faction": "政進会"
+    },
+    {
+      "name": "星伸一",
+      "faction": "公明党海老名市議員団"
+    },
+    {
+      "name": "ありいあいこ",
+      "faction": "涼風の会"
+    },
+    {
+      "name": "さのるみ",
+      "faction": "無会派"
+    },
+    {
+      "name": "森英之",
+      "faction": "政進会"
+    },
+    {
+      "name": "伊左次雄介",
+      "faction": "無会派"
+    }
+  ],
+  "memberNote": "定数22人・現員21人（欠員1人。公式議員名簿の掲載は21人）。議長・倉橋正美（政進会）、副議長・大塚真樹（政進会）は令和8年11月11日の第4回臨時会で選出。会派構成は政進会8人、公明党海老名市議員団3人、日本共産党議員団2人、涼風の会2人、立憲民主えびな2人、無会派4人。なお令和8年第3回定例会で議員提出議案第1号「海老名市議会議員定数条例の一部改正について」が原案可決されたことが公式会議結果で確認できるが、改正後の定数・適用時期は今回確認した公式資料の範囲では明記を確認できなかったため、上記定数は現任期の22人として記載した。",
+  "sources": [
+    {
+      "label": "海老名市議会 公式サイト",
+      "url": "https://www.city.ebina.kanagawa.jp/shigikai/"
+    },
+    {
+      "label": "議決結果と各個人の賛否の状況（公式）",
+      "url": "https://ebina.gijiroku.com/g07_gian_sanpi.asp"
+    }
+  ]
+}
