@@ -1,6 +1,6 @@
 {
   "fiscalYearLabel": "令和8年",
-  "yearOverview": "令和8年は定例会4回・臨時会4回の計8会期があり、第4回定例会（12月2日〜18日）は開催中です。令和9年第1回定例会は開催予定としてのみ触れています。\n第1回定例会では一般会計617億1,100万円（+4.0％、5年連続で過去最大）の当初予算を賛成16・反対3で可決し、みんなの自治会推進条例などを新設しました。第3回定例会では令和7年度一般会計決算が本市初の不認定となり、農業振興対策事業補助金の不適切な事務処理が大きな争点になりました。議員定数を22人から20人へ削減する条例も可決されています。\n上程は議案・陳情・報告など計130件で、否決は確認できていません。一般質問は定例会4回で延べ66人（12月は通告分）。代表質問の区分は公式資料で確認できないため、全て一般質問として扱っています。議員ごとの賛否は公式公表があるため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。",
+  "yearOverview": "令和8年は定例会4回・臨時会4回の計8会期があり、第4回定例会（12月2日〜18日）は終了しました。令和9年第1回定例会は開催予定としてのみ触れています。\n第1回定例会では一般会計617億1,100万円（+4.0％、5年連続で過去最大）の当初予算を賛成16・反対3で可決し、みんなの自治会推進条例などを新設しました。第3回定例会では令和7年度一般会計決算が本市初の不認定となり、農業振興対策事業補助金の不適切な事務処理が大きな争点になりました。議員定数を22人から20人へ削減する条例も可決されています。\n上程は議案・陳情・報告など計135件で、否決は確認できていません。一般質問は定例会4回で延べ66人（12月は通告17人）。代表質問の区分は公式資料で確認できないため、全て一般質問として扱っています。議員ごとの賛否は公式公表があるため、確認できた範囲で賛否数を載せています。公式にない賛否や問答は推測で書いていません。",
   "sessions": [
     {
       "id": "2026-01-extra1",
@@ -1419,32 +1419,35 @@
       "id": "2026-12-regular4",
       "name": "令和8年第4回定例会",
       "type": "定例会",
-      "status": "ongoing",
-      "overview": "調査時点（2026-12-13）で会期中。12月2日に委員会付託省略の7件（議案第80・85・87・88・89・91・95号）が可決・同意され、東口自由通路電線共同溝委託のみ反対2人。残り12件は常任委員会審査を経て12月18日採決予定。文化交流拠点第1期契約、農業補助金返還和解、指定管理者指定、補正予算が主要論点。未議決分の議案名は公式会議結果（初日分）に未掲載のため議員ブログで確認し、公式再確認が必要。",
+      "status": "held",
+      "overview": "12月2日〜18日に開かれ、議案第77〜98号と議員提出議案第4・5号の計24件が審議されました。12月2日に委員会付託省略の7件、12月16日に追加上程の2件、12月18日に残り15件が議決され、人権擁護委員の推薦（議案第91号）は同意、その他は全て原案可決でした。文化交流拠点第1期の工事請負契約（議案第86号）は賛成15・反対3、農業振興対策事業補助金の返還に係る和解（議案第90号）は賛成12・反対6と意見が分かれました。一般質問は17人が通告しました。議会だよりの12月定例会分と会議録は、2026年12月28日時点で未掲載のため、質疑・答弁の要旨は掲載後に補います。",
       "bills": [
         {
           "id": "2026-12-regular4-1",
           "number": "議案第77号",
           "title": "海老名市市税条例の一部改正について",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成18・反対0"
         },
         {
           "id": "2026-12-regular4-2",
           "number": "議案第78号",
           "title": "海老名市国民健康保険条例の一部改正について",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成18・反対0"
         },
         {
           "id": "2026-12-regular4-3",
           "number": "議案第79号",
           "title": "海老名市都市公園条例の一部改正について",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成17・反対1"
         },
         {
           "id": "2026-12-regular4-4",
@@ -1459,33 +1462,37 @@
           "id": "2026-12-regular4-5",
           "number": "議案第81号",
           "title": "海老名市火災予防条例の一部改正について",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成18・反対0"
         },
         {
           "id": "2026-12-regular4-6",
           "number": "議案第82号",
           "title": "指定管理者の指定について（海老名運動公園・北部公園・中野公園・海老名市立スポーツ施設）",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成17・反対1"
         },
         {
           "id": "2026-12-regular4-7",
           "number": "議案第83号",
           "title": "指定管理者の指定について（海老名駅西口特定公共施設）",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成18・反対0"
         },
         {
           "id": "2026-12-regular4-8",
           "number": "議案第84号",
           "title": "指定管理者の指定の期間の変更について（海老名市文化会館・海老名市民ギャラリー）",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成15・反対3"
         },
         {
           "id": "2026-12-regular4-9",
@@ -1500,11 +1507,12 @@
           "id": "2026-12-regular4-10",
           "number": "議案第86号",
           "title": "工事請負契約の締結について（（仮称）海老名市文化交流拠点第1期施設整備事業（設計・施工一括発注方式））",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
           "summary": "文化交流拠点第1期施設整備の設計・施工一括発注契約。当初予算では文化交流拠点施設整備に1億900万円が計上されていた。",
-          "discussion": "12月8〜10日の常任委員会で質疑され、12月18日本会議で採決予定（調査時点2026-12-13では未議決）。"
+          "discussion": "総務常任委員会で審査され、12月18日の本会議で賛成15・反対3で原案可決されました。",
+          "vote": "賛成15・反対3"
         },
         {
           "id": "2026-12-regular4-11",
@@ -1537,11 +1545,12 @@
           "id": "2026-12-regular4-14",
           "number": "議案第90号",
           "title": "令和7年度海老名市農業振興対策事業補助金（集出荷車両更新事業）の返還に係る和解について",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
           "summary": "9月定例会で一般会計決算不認定の原因となった農業振興対策事業補助金（集出荷車両更新事業）の返還に係る和解案。",
-          "discussion": "補助金返還と再発防止・説明責任が争点。12月18日採決予定で調査時点では未議決。"
+          "discussion": "経済建設常任委員会で審査され、12月18日の本会議で賛成12・反対6で原案可決されました。補助金返還と再発防止・説明責任が争点となりました。",
+          "vote": "賛成12・反対6"
         },
         {
           "id": "2026-12-regular4-15",
@@ -1556,25 +1565,28 @@
           "id": "2026-12-regular4-16",
           "number": "議案第92号",
           "title": "令和8年度海老名市一般会計補正予算（第6号）",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成15・反対3"
         },
         {
           "id": "2026-12-regular4-17",
           "number": "議案第93号",
           "title": "令和8年度海老名市国民健康保険事業特別会計補正予算（第2号）",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成18・反対0"
         },
         {
           "id": "2026-12-regular4-18",
           "number": "議案第94号",
           "title": "令和8年度海老名市介護保険事業特別会計補正予算（第2号）",
-          "result": "審議中（12月18日採決予定）",
+          "result": "原案可決（12月18日）",
           "detailStatus": "pending",
-          "sourceUrl": "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成15・反対3"
         },
         {
           "id": "2026-12-regular4-19",
@@ -1584,6 +1596,51 @@
           "detailStatus": "pending",
           "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg156_R8.12.2kekka%20.pdf",
           "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-12-regular4-20",
+          "number": "議案第96号",
+          "title": "物品の取得について（海老名市立今泉小学校増築校舎備品）",
+          "result": "原案可決（12月16日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成17・反対0"
+        },
+        {
+          "id": "2026-12-regular4-21",
+          "number": "議案第97号",
+          "title": "工事請負契約の締結について（大谷杉久保近隣公園整備工事）",
+          "result": "原案可決（12月16日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成16・反対1"
+        },
+        {
+          "id": "2026-12-regular4-22",
+          "number": "議案第98号",
+          "title": "令和8年度海老名市一般会計補正予算（第7号）",
+          "result": "原案可決（12月18日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成18・反対0"
+        },
+        {
+          "id": "2026-12-regular4-23",
+          "number": "議員提出議案第4号",
+          "title": "市長の専決処分事項の指定について",
+          "result": "原案可決（12月18日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成14・反対4"
+        },
+        {
+          "id": "2026-12-regular4-24",
+          "number": "議員提出議案第5号",
+          "title": "海老名市議会の個人情報の保護に関する条例の一部改正について",
+          "result": "原案可決（12月18日）",
+          "detailStatus": "pending",
+          "sourceUrl": "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+          "vote": "賛成17・反対1"
         }
       ],
       "questions": [
@@ -1674,14 +1731,13 @@
         }
       ],
       "sourceUrls": [
-        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg156_R8.12.2kekka%20.pdf",
-        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/koho/KhB833_12.pdf",
-        "https://www.city.ebina.kanagawa.jp/koho/1007115/press/1018489/1019458/1019481.html",
-        "https://ameblo.jp/kento-fj814/entry-12986316854.html"
+        "https://ebina.gijiroku.com/voices/GikaiDoc/attach/Congress/Kg158_kekka.pdf",
+        "https://ebina.gijiroku.com/voices/g07_Congress.asp",
+        "https://ebina.gijiroku.com/g07_Koho.asp"
       ],
       "startDate": "2026-12-02",
       "endDate": "2026-12-18",
-      "notes": "会期中（12月18日まで予定）。初日可決分以外は審議中で、未議決分の議案名は公式会議結果の公表後に再確認が必要です。一般質問は通告項目のみ掲載しています。"
+      "notes": "審議結果と賛否数は公式の会議結果（令和8年12月18日更新）で確認しました。一般質問は発言通告の項目のみ掲載しています。議会だより12月定例会分・会議録が掲載されたら、質疑・答弁の要旨を補います。"
     },
     {
       "id": "2027-03-regular1",
@@ -1788,7 +1844,7 @@
   "sources": [
     {
       "label": "海老名市議会 公式サイト",
-      "url": "https://www.city.ebina.kanagawa.jp/shigikai/"
+      "url": "https://ebina.gijiroku.com/"
     },
     {
       "label": "議決結果と各個人の賛否の状況（公式）",
